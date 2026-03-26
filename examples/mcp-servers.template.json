@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "superapp-swagger-dev": {
+      "command": "node",
+      "args": ["C:/path/to/superapp-mcp/build/index.js"],
+      "env": {
+        "SWAGGER_URL": "http://localhost:8000/swagger/doc.json"
+      }
+    },
+    "superapp-swagger-staging": {
+      "command": "node",
+      "args": ["C:/path/to/superapp-mcp/build/index.js"],
+      "env": {
+        "SWAGGER_URL": "https://staging-superapp.internal/swagger/doc.json"
+      }
+    },
+    "superapp-swagger-prod": {
+      "command": "node",
+      "args": ["C:/path/to/superapp-mcp/build/index.js"],
+      "env": {
+        "SWAGGER_URL": "https://superapp.internal/swagger/doc.json"
+      }
+    }
+  }
+}

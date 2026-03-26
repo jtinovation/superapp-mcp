@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "superapp-swagger-dev-docker": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "-e",
+        "SWAGGER_URL=http://host.docker.internal:8000/swagger/doc.json",
+        "superapp-mcp:latest"
+      ]
+    }
+  }
+}

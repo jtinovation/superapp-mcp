@@ -1,0 +1,31 @@
+{
+  "name": "superapp-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Superapp Swagger/OpenAPI bridge",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "typecheck": "tsc --noEmit",
+    "docker:build": "docker build -t superapp-mcp:latest .",
+    "docker:run": "docker run --rm -i -e SWAGGER_URL=http://host.docker.internal:8000/swagger/doc.json superapp-mcp:latest",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "swagger",
+    "openapi",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "axios": "^1.13.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}

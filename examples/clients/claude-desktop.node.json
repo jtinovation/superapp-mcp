@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "superapp-swagger": {
+      "command": "node",
+      "args": ["C:/path/to/superapp-mcp/build/index.js"],
+      "env": {
+        "SWAGGER_URL": "http://localhost:8000/swagger/doc.json"
+      }
+    }
+  }
+}
